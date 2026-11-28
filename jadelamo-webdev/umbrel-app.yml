@@ -1,0 +1,32 @@
+manifestVersion: 1
+
+id: jadelamo-webdev
+name: JADELAMO WEBDEV
+tagline: Servidor web PHP 8.3, MariaDB y phpMyAdmin
+icon: https://raw.githubusercontent.com/Nerusete/umbrel/main/jadelamo-webdev/icon.svg
+category: developer
+version: "1.0.0"
+port: 41064
+
+description: >-
+  Entorno de desarrollo web para UmbrelOS. Incluye Apache con PHP 8.3,
+  MariaDB y phpMyAdmin. Utiliza directamente la carpeta htdocs existente
+  en tu Umbrel para que puedas probar tus proyectos PHP desde el navegador.
+  phpMyAdmin está disponible en el puerto 41065.
+
+developer: JADELAMO
+website: https://www.php.net/
+repo: https://github.com/Nerusete/umbrel
+support: https://github.com/Nerusete/umbrel/issues
+submitter: Nerusete
+submission: https://github.com/Nerusete/umbrel
+
+releaseNotes: >-
+  Primera versión de JADELAMO WEBDEV para UmbrelOS 2.0.
+  Apache y PHP 8.3 sirven los proyectos existentes de htdocs.
+  MariaDB conserva sus datos y phpMyAdmin permite administrar las bases de datos.
+
+dependencies: []
+path: ""
+defaultUsername: root
+defaultPassword: "JadelamoWebDev_2026!"
