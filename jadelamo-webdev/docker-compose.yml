@@ -32,7 +32,7 @@ services:
     image: phpmyadmin:5.2.3-apache
     restart: unless-stopped
     environment:
-      PMA_HOST: jadelamo-webdev_db_1
+      PMA_HOST: db
       PMA_PORT: 3306
       PMA_ARBITRARY: "0"
       UPLOAD_LIMIT: 256M
